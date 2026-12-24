@@ -1,0 +1,571 @@
+/* ================================
+   RESEARCH IMPACT
+================================ */
+
+.research-impact-section {
+  position: relative;
+  padding: 115px 0;
+  overflow: hidden;
+  background: var(--color-bg-secondary);
+}
+
+.research-impact-container {
+  width: min(var(--container-width), 90%);
+  margin: 0 auto;
+}
+
+/* ================================
+   HEADING
+================================ */
+
+.research-impact-heading {
+  max-width: 850px;
+  margin-bottom: 55px;
+}
+
+.research-impact-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+  color: var(--color-cyan);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.research-impact-title {
+  margin: 0;
+  color: var(--color-white);
+  font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -1.5px;
+}
+
+.research-impact-title span {
+  display: block;
+  background: var(--gradient-primary);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.research-impact-description {
+  max-width: 680px;
+  margin: 22px 0 0;
+  color: var(--color-muted);
+  font-size: 0.98rem;
+  line-height: 1.9;
+}
+
+/* ================================
+   MAIN LAYOUT
+================================ */
+
+.research-impact-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 25px;
+}
+
+/* ================================
+   IMPACT CARDS
+================================ */
+
+.research-impact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.research-impact-card {
+  position: relative;
+  min-height: 190px;
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.018);
+  transition:
+    transform var(--transition-normal),
+    border-color var(--transition-normal),
+    background var(--transition-normal);
+}
+
+.research-impact-card:hover {
+  transform: translateX(6px);
+  border-color: var(--color-border-glow);
+  background: rgba(0, 210, 255, 0.035);
+}
+
+.research-impact-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 17px;
+}
+
+.research-impact-number {
+  color: var(--color-cyan);
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.research-impact-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border-glow);
+  border-radius: 12px;
+  color: var(--color-cyan);
+  background: rgba(0, 210, 255, 0.06);
+  transition: transform var(--transition-normal);
+}
+
+.research-impact-card:hover .research-impact-icon {
+  transform: rotate(-8deg);
+}
+
+.research-impact-label {
+  color: var(--color-cyan);
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.research-impact-card-content h3 {
+  margin: 7px 0;
+  color: var(--color-white);
+  font-size: 1.08rem;
+  font-weight: 600;
+}
+
+.research-impact-card-content p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  line-height: 1.75;
+}
+
+.research-impact-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 14px;
+}
+
+.research-impact-card-footer span {
+  color: var(--color-muted);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+}
+
+.research-impact-card-footer svg {
+  color: var(--color-cyan);
+  transition: transform var(--transition-normal);
+}
+
+.research-impact-card:hover .research-impact-card-footer svg {
+  transform: translate(3px, -3px);
+}
+
+/* ================================
+   VISUAL PANEL
+================================ */
+
+.research-impact-visual {
+  position: relative;
+  min-height: 650px;
+  padding: 27px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(
+      circle at 50% 43%,
+      rgba(0, 210, 255, 0.11),
+      transparent 58%
+    ),
+    rgba(255, 255, 255, 0.018);
+}
+
+.research-impact-visual-grid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.17;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 38px 38px;
+  mask-image: radial-gradient(circle, black, transparent 85%);
+  pointer-events: none;
+}
+
+.research-impact-visual-top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--color-cyan);
+}
+
+.research-impact-visual-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-muted);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.research-impact-visual-status span:first-child {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-cyan);
+  box-shadow: 0 0 12px var(--color-cyan);
+}
+
+/* ================================
+   ORBIT VISUAL
+================================ */
+
+.research-impact-visual-main {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.research-impact-orbit {
+  position: relative;
+  width: 310px;
+  height: 310px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.research-impact-orbit-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px solid rgba(0, 210, 255, 0.18);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.research-impact-orbit-one {
+  width: 42%;
+  height: 42%;
+  animation: impact-orbit-rotate 22s linear infinite;
+}
+
+.research-impact-orbit-two {
+  width: 70%;
+  height: 70%;
+  border-style: dashed;
+  animation: impact-orbit-rotate 32s linear infinite reverse;
+}
+
+.research-impact-orbit-three {
+  width: 98%;
+  height: 98%;
+  border-color: rgba(120, 130, 255, 0.17);
+  animation: impact-orbit-rotate 45s linear infinite;
+}
+
+.research-impact-orbit-center {
+  position: relative;
+  z-index: 2;
+  width: 125px;
+  height: 125px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  border: 1px solid rgba(0, 210, 255, 0.55);
+  border-radius: 50%;
+  color: var(--color-cyan);
+  background: radial-gradient(
+    circle,
+    rgba(0, 210, 255, 0.15),
+    rgba(0, 210, 255, 0.015)
+  );
+  box-shadow:
+    0 0 45px rgba(0, 210, 255, 0.13),
+    inset 0 0 30px rgba(0, 210, 255, 0.08);
+  animation: impact-pulse 4s ease-in-out infinite;
+}
+
+.research-impact-orbit-center span {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.research-impact-orbit-point {
+  position: absolute;
+  z-index: 3;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--color-cyan);
+  box-shadow: 0 0 15px var(--color-cyan);
+}
+
+.impact-point-one {
+  top: 5%;
+  left: 48%;
+}
+
+.impact-point-two {
+  right: 4%;
+  bottom: 25%;
+}
+
+.impact-point-three {
+  bottom: 12%;
+  left: 12%;
+}
+
+/* ================================
+   VISUAL COPY
+================================ */
+
+.research-impact-visual-copy {
+  text-align: center;
+}
+
+.research-impact-visual-copy h3 {
+  margin: 0;
+  color: var(--color-white);
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.research-impact-visual-copy h3 span {
+  display: block;
+  color: var(--color-cyan);
+}
+
+.research-impact-visual-copy p {
+  max-width: 360px;
+  margin: 10px auto 0;
+  color: var(--color-muted);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+/* ================================
+   DATA POINTS
+================================ */
+
+.research-impact-data {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 20px 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.research-impact-data-item {
+  text-align: center;
+}
+
+.research-impact-data-item > span {
+  color: var(--color-cyan);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.research-impact-data-item p {
+  margin: 6px 0 0;
+  color: var(--color-muted);
+  font-size: 0.72rem;
+}
+
+/* Visual Footer */
+
+.research-impact-visual-footer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-muted);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.research-impact-footer-line {
+  width: 25px;
+  height: 1px;
+  background: var(--color-cyan);
+}
+
+/* ================================
+   CLOSING STATEMENT
+================================ */
+
+.research-impact-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  margin-top: 65px;
+}
+
+.research-impact-bottom-mark {
+  color: var(--color-cyan);
+  font-size: 3.5rem;
+  line-height: 0.7;
+}
+
+.research-impact-bottom p {
+  max-width: 600px;
+  margin: 0;
+  color: var(--color-white);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.research-impact-bottom-line {
+  width: 35px;
+  height: 1px;
+  background: var(--color-cyan);
+}
+
+/* ================================
+   ANIMATIONS
+================================ */
+
+@keyframes impact-orbit-rotate {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes impact-pulse {
+  0%,
+  100% {
+    box-shadow:
+      0 0 45px rgba(0, 210, 255, 0.13),
+      inset 0 0 30px rgba(0, 210, 255, 0.08);
+  }
+
+  50% {
+    box-shadow:
+      0 0 65px rgba(0, 210, 255, 0.23),
+      inset 0 0 40px rgba(0, 210, 255, 0.13);
+  }
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 1000px) {
+  .research-impact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .research-impact-visual {
+    min-height: 620px;
+  }
+}
+
+@media (max-width: 650px) {
+  .research-impact-section {
+    padding: 85px 0;
+  }
+
+  .research-impact-heading {
+    margin-bottom: 35px;
+  }
+
+  .research-impact-card {
+    min-height: 185px;
+  }
+
+  .research-impact-visual {
+    min-height: 540px;
+    padding: 20px;
+  }
+
+  .research-impact-orbit {
+    width: 270px;
+    height: 270px;
+  }
+
+  .research-impact-orbit-center {
+    width: 105px;
+    height: 105px;
+  }
+
+  .research-impact-orbit-center svg {
+    width: 30px;
+  }
+
+  .research-impact-data {
+    gap: 5px;
+  }
+
+  .research-impact-data-item p {
+    font-size: 0.65rem;
+  }
+
+  .research-impact-bottom {
+    gap: 10px;
+    margin-top: 45px;
+  }
+
+  .research-impact-bottom-line {
+    width: 18px;
+    flex-shrink: 0;
+  }
+
+  .research-impact-bottom p {
+    font-size: 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .research-impact-orbit-ring,
+  .research-impact-orbit-center {
+    animation: none;
+  }
+
+  .research-impact-card,
+  .research-impact-icon,
+  .research-impact-card-footer svg {
+    transition: none;
+  }
+}

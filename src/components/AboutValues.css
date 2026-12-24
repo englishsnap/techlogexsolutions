@@ -1,0 +1,179 @@
+.about-values-section {
+  position: relative;
+  overflow: hidden;
+  padding: 110px 24px;
+  background: var(--color-bg-secondary);
+}
+
+.about-values-container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+.about-values-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.about-values-heading h2 {
+  margin: 20px 0 18px;
+  color: var(--color-white);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.about-values-heading > p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: var(--color-muted);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.about-value-card {
+  position: relative;
+  display: flex;
+  min-height: 300px;
+  flex-direction: column;
+  padding: 28px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg);
+  transition:
+    transform var(--transition-normal),
+    border-color var(--transition-normal),
+    box-shadow var(--transition-normal);
+}
+
+.about-value-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-border-glow);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+}
+
+.about-value-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.about-value-number {
+  color: var(--color-muted);
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+}
+
+.about-value-icon {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  color: var(--color-cyan);
+  border: 1px solid var(--color-border-glow);
+  border-radius: 15px;
+  background: rgba(0, 220, 255, 0.07);
+  transition:
+    background var(--transition-normal),
+    transform var(--transition-normal);
+}
+
+.about-value-card:hover .about-value-icon {
+  transform: rotate(-5deg);
+  background: rgba(0, 220, 255, 0.13);
+}
+
+.about-value-card h3 {
+  margin: 0 0 12px;
+  color: var(--color-white);
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.about-value-card > p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.about-value-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 25px;
+  color: var(--color-cyan);
+}
+
+.about-value-card-bottom span {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 1.7px;
+}
+
+.about-value-card-bottom svg {
+  transition: transform var(--transition-normal);
+}
+
+.about-value-card:hover .about-value-card-bottom svg {
+  transform: translate(4px, -4px);
+}
+
+/* Responsive styles */
+
+@media (max-width: 950px) {
+  .about-values-section {
+    padding: 90px 22px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-values-section {
+    padding: 70px 18px;
+  }
+
+  .about-values-heading {
+    margin-bottom: 38px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-value-card {
+    min-height: 270px;
+    padding: 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-value-card,
+  .about-value-icon,
+  .about-value-card-bottom svg {
+    transition: none;
+  }
+
+  .about-value-card:hover {
+    transform: none;
+  }
+
+  .about-value-card:hover .about-value-icon {
+    transform: none;
+  }
+}

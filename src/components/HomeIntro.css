@@ -1,0 +1,570 @@
+
+/* =========================================
+   HOME INTRO SECTION
+========================================= */
+
+.home-intro {
+  position: relative;
+  padding: 120px 0;
+  overflow: hidden;
+  background: var(--color-bg-secondary);
+  isolation: isolate;
+}
+
+.intro-background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.intro-glow {
+  position: absolute;
+  top: 5%;
+  right: -15%;
+  width: 550px;
+  height: 550px;
+  border-radius: 50%;
+  background: rgba(34, 211, 238, 0.045);
+  filter: blur(110px);
+}
+
+.intro-container {
+  width: min(100% - 48px, var(--container-width));
+  margin-inline: auto;
+}
+
+/* =========================================
+   MAIN INTRO GRID
+========================================= */
+
+.intro-main-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.intro-content {
+  animation: fadeUp 0.8s ease both;
+}
+
+.intro-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: var(--color-cyan);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 24px;
+}
+
+.intro-eyebrow span {
+  width: 30px;
+  height: 1px;
+  background: var(--gradient-primary);
+}
+
+.intro-title {
+  display: flex;
+  flex-direction: column;
+
+  color: var(--color-white);
+  font-size: clamp(2.5rem, 4.5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -2px;
+}
+
+.intro-title span {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.intro-description {
+  margin-top: 28px;
+  color: var(--color-text);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.intro-secondary-description {
+  margin-top: 17px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   INTRO BUTTON
+========================================= */
+
+.intro-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-top: 30px;
+  padding-bottom: 8px;
+
+  color: var(--color-cyan);
+  font-size: 13px;
+  font-weight: 700;
+
+  border-bottom: 1px solid var(--color-border-glow);
+
+  transition: var(--transition-normal);
+}
+
+.intro-button:hover {
+  color: var(--color-white);
+  border-color: var(--color-cyan);
+}
+
+.intro-button svg {
+  transition: transform var(--transition-fast);
+}
+
+.intro-button:hover svg {
+  transform: translate(4px, -4px);
+}
+
+/* =========================================
+   INTELLIGENCE VISUAL
+========================================= */
+
+.intro-visual {
+  position: relative;
+  max-width: 500px;
+  width: 100%;
+  margin-inline: auto;
+
+  padding: 20px;
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+
+  background: rgba(17, 27, 45, 0.45);
+  box-shadow: var(--shadow-card);
+}
+
+.intro-visual-header,
+.intro-visual-footer {
+  color: var(--color-muted);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.intro-visual-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.intro-visual-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-cyan);
+  box-shadow: 0 0 12px var(--color-cyan);
+}
+
+.intro-visual-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 0.95;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Circular Rings */
+
+.intro-orbit {
+  position: absolute;
+  border: 1px solid rgba(34, 211, 238, 0.15);
+  border-radius: 50%;
+}
+
+.intro-orbit-one {
+  width: 48%;
+  height: 48%;
+  border-top-color: var(--color-cyan);
+  animation: orbitRotate 22s linear infinite;
+}
+
+.intro-orbit-two {
+  width: 68%;
+  height: 68%;
+  border-right-color: rgba(57, 135, 255, 0.7);
+  animation: orbitRotate 28s linear infinite reverse;
+}
+
+.intro-orbit-three {
+  width: 88%;
+  height: 88%;
+  border-bottom-color: rgba(34, 211, 238, 0.5);
+  animation: orbitRotate 35s linear infinite;
+}
+
+/* Center */
+
+.intro-center {
+  position: relative;
+  z-index: 2;
+
+  width: 37%;
+  aspect-ratio: 1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  border-radius: 50%;
+  border: 1px solid var(--color-border-glow);
+
+  background: radial-gradient(
+    circle,
+    rgba(34, 211, 238, 0.15),
+    rgba(13, 20, 34, 0.95) 75%
+  );
+
+  box-shadow:
+    0 0 45px rgba(34, 211, 238, 0.12),
+    inset 0 0 25px rgba(34, 211, 238, 0.1);
+
+  animation: corePulse 5s ease-in-out infinite;
+}
+
+.intro-center-icon {
+  color: var(--color-cyan);
+}
+
+.intro-center-number {
+  color: var(--color-white);
+  font-size: clamp(25px, 4vw, 43px);
+  font-weight: 800;
+}
+
+.intro-center-title {
+  color: var(--color-cyan);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.intro-center-description {
+  color: var(--color-muted);
+  font-size: 7px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* Orbit Labels */
+
+.intro-orbit-label {
+  position: absolute;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 9px 12px;
+
+  color: var(--color-text);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+
+  background: rgba(8, 12, 21, 0.9);
+  box-shadow: var(--shadow-card);
+}
+
+.intro-orbit-label span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-cyan);
+}
+
+.intro-label-1 {
+  top: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.intro-label-2 {
+  right: 0;
+  top: 48%;
+}
+
+.intro-label-3 {
+  bottom: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.intro-label-4 {
+  left: 0;
+  top: 48%;
+}
+
+.intro-visual-footer {
+  padding-top: 16px;
+  text-align: center;
+  border-top: 1px solid var(--color-border);
+}
+
+/* =========================================
+   PHILOSOPHY
+========================================= */
+
+.intro-philosophy {
+  margin-top: 125px;
+}
+
+.philosophy-heading {
+  margin-bottom: 40px;
+}
+
+.philosophy-heading .intro-eyebrow {
+  margin-bottom: 15px;
+}
+
+.philosophy-title {
+  color: var(--color-white);
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+/* =========================================
+   PHILOSOPHY CARDS
+========================================= */
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.philosophy-card {
+  position: relative;
+  padding: 30px;
+
+  overflow: hidden;
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+
+  background: rgba(17, 27, 45, 0.55);
+
+  transition:
+    transform var(--transition-normal),
+    border-color var(--transition-normal),
+    background var(--transition-normal);
+}
+
+.philosophy-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 0;
+  height: 2px;
+
+  background: var(--gradient-primary);
+
+  transition: width var(--transition-normal);
+}
+
+.philosophy-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--color-border-glow);
+  background: rgba(17, 27, 45, 0.9);
+}
+
+.philosophy-card:hover::before {
+  width: 100%;
+}
+
+.philosophy-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 30px;
+}
+
+.philosophy-icon {
+  width: 49px;
+  height: 49px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--color-cyan);
+
+  border: 1px solid var(--color-border-glow);
+  border-radius: 13px;
+
+  background: var(--color-cyan-soft);
+
+  transition: var(--transition-normal);
+}
+
+.philosophy-card:hover .philosophy-icon {
+  transform: rotate(-8deg);
+  box-shadow: var(--shadow-glow);
+}
+
+.philosophy-number {
+  color: var(--color-muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.philosophy-card h4 {
+  color: var(--color-white);
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 13px;
+}
+
+.philosophy-card p {
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+.philosophy-card-line {
+  width: 35px;
+  height: 2px;
+  background: var(--gradient-primary);
+  transition: width var(--transition-normal);
+}
+
+.philosophy-card:hover .philosophy-card-line {
+  width: 75px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+  .intro-main-grid {
+    gap: 40px;
+  }
+
+  .intro-title {
+    font-size: clamp(2.3rem, 4.5vw, 3.2rem);
+  }
+
+  .philosophy-card {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .home-intro {
+    padding: 85px 0;
+  }
+
+  .intro-container {
+    width: min(100% - 36px, var(--container-width));
+  }
+
+  .intro-main-grid {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .intro-title {
+    font-size: clamp(2.4rem, 8vw, 3.5rem);
+  }
+
+  .intro-description {
+    font-size: 15px;
+  }
+
+  .intro-visual {
+    max-width: 470px;
+  }
+
+  .intro-philosophy {
+    margin-top: 85px;
+  }
+
+  .philosophy-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .philosophy-card {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .home-intro {
+    padding: 70px 0;
+  }
+
+  .intro-title {
+    font-size: 2.4rem;
+    letter-spacing: -1.5px;
+  }
+
+  .intro-description {
+    font-size: 14px;
+  }
+
+  .intro-secondary-description {
+    font-size: 13px;
+  }
+
+  .intro-visual {
+    padding: 13px;
+  }
+
+  .intro-orbit-label {
+    padding: 7px 9px;
+    font-size: 7px;
+  }
+
+  .intro-center-title {
+    font-size: 8px;
+  }
+
+  .intro-center-description {
+    font-size: 6px;
+  }
+
+  .intro-philosophy {
+    margin-top: 70px;
+  }
+
+  .philosophy-card {
+    padding: 23px;
+  }
+}
